@@ -90,6 +90,16 @@ h2{font-size:clamp(38px,6vw,72px);margin-bottom:14px}
 .steps h3{font-size:26px;margin:10px 0 6px;color:var(--red)}.steps p{margin:0;font-size:17px}
 .plan{background:#fff;color:var(--ink);box-shadow:8px 8px 0 var(--ink);padding:26px;max-width:820px;display:flex;gap:24px;align-items:center}
 .plan .logo{width:84px;flex:none}.plan h3{font-size:30px;color:var(--red);margin-bottom:6px}.plan p{margin:0;font-size:17px}
+/* videos */
+.reel{display:flex;gap:26px;overflow-x:auto;padding:4px 18px 26px 4px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.vid{flex:0 0 220px;aspect-ratio:9/16;scroll-snap-align:start;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;color:#fff;text-decoration:none;background:linear-gradient(135deg,transparent 0 36%,rgba(234,221,200,.16) 36% 52%,transparent 52%),linear-gradient(160deg,#3d0c10,#140808);border:2px solid rgba(255,255,255,.25);box-shadow:8px 8px 0 var(--red);transition:transform .15s,box-shadow .15s}
+.vid:hover{transform:translate(-4px,-4px);box-shadow:12px 12px 0 var(--red)}
+.vid:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.vid .play{position:absolute;left:50%;top:42%;width:66px;height:66px;margin:-33px 0 0 -33px;background:#fff;border-radius:50%}
+.vid .play::after{content:"";position:absolute;left:26px;top:19px;border-style:solid;border-width:14px 0 14px 23px;border-color:transparent transparent transparent var(--red)}
+.vid .badge{position:absolute;top:12px;left:12px;background:var(--gold);color:var(--ink);font:800 13px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;padding:4px 9px 3px}
+.vid h3{font-size:26px;margin-bottom:4px}
+.vid small{font:600 13px Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
 /* final */
 .final{text-align:center;padding:100px 0 90px}
 .final h2{font-size:clamp(44px,8vw,110px)}
@@ -173,6 +183,20 @@ section.paper,.hero::before{background:var(--cream) url("data:image/jpeg;base64,
         <div class="card rv"><h3 data-t="b2t"></h3><p data-t="b2p"></p></div>
         <div class="card rv"><h3 data-t="b3t"></h3><p data-t="b3p"></p></div>
         <div class="card rv"><h3 data-t="b4t"></h3><p data-t="b4p"></p></div>
+        <div class="card rv"><h3 data-t="b5t"></h3><p data-t="b5p"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" style="background:var(--ink)">
+    <div class="wrap">
+      <h2 class="rv" data-t="vT"></h2>
+      <p class="lead rv" data-t="vL"></p>
+      <div class="reel rv">
+        <a class="vid" href="https://youtube.com/shorts/-hAgxz3Fm2Q?si=2_eSRWJAo6d2takd" target="_blank" rel="noopener"><span class="badge" data-t="vB"></span><span class="play"></span><h3><span data-t="vP"></span> 01</h3><small><span data-t="vW"></span> · 1 min</small></a>
+        <a class="vid" href="https://youtube.com/shorts/-hAgxz3Fm2Q?si=2_eSRWJAo6d2takd" target="_blank" rel="noopener"><span class="badge" data-t="vB"></span><span class="play"></span><h3><span data-t="vP"></span> 02</h3><small><span data-t="vW"></span> · 1 min</small></a>
+        <a class="vid" href="https://youtube.com/shorts/-hAgxz3Fm2Q?si=2_eSRWJAo6d2takd" target="_blank" rel="noopener"><span class="badge" data-t="vB"></span><span class="play"></span><h3><span data-t="vP"></span> 03</h3><small><span data-t="vW"></span> · 1 min</small></a>
+        <a class="vid" href="https://youtube.com/shorts/-hAgxz3Fm2Q?si=2_eSRWJAo6d2takd" target="_blank" rel="noopener"><span class="badge" data-t="vB"></span><span class="play"></span><h3><span data-t="vP"></span> 04</h3><small><span data-t="vW"></span> · 1 min</small></a>
       </div>
     </div>
   </section>
@@ -214,6 +238,8 @@ benT:"What you get",b1t:"Watch matches live",b1p:"Follow every match in real tim
 b2t:"Official club platform",b2p:"Access Argentinos Juniors’ platform with your personal member account.",
 b3t:"Manage it online",b3p:"Register, renew and update your details from any country, any time.",
 b4t:"Exclusive content",b4p:"Members-only news, videos and behind-the-scenes from the club.",
+b5t:"Youth team matches",b5p:"Access youth matches from Octava to Reserva and see the real talent nursery up close.",
+vT:"Tomorrow’s idols, in one minute",vL:"One-minute micro-videos of young players from the club’s youth divisions. Exclusive for international members.",vB:"Members only",vP:"Young player",vW:"Watch",
 stT:"Join in three steps",s1t:"Create your account",s1p:"Open the member portal and register with your email.",
 s2t:"Choose your membership",s2p:"Select the international option and complete the payment.",
 s3t:"Enjoy your benefits",s3p:"Log in to watch matches and see exclusive content.",
@@ -232,6 +258,8 @@ benT:"Cosa ricevi",b1t:"Partite in diretta",b1p:"Segui ogni partita in tempo rea
 b2t:"Piattaforma ufficiale",b2p:"Accedi alla piattaforma dell’Argentinos Juniors con il tuo account personale da socio.",
 b3t:"Gestisci tutto online",b3p:"Iscriviti, rinnova e aggiorna i tuoi dati da qualsiasi paese, in ogni momento.",
 b4t:"Contenuti esclusivi",b4p:"Notizie, video e dietro le quinte riservati ai soci.",
+b5t:"Partite del settore giovanile",b5p:"Accedi alle partite delle giovanili, dall’Octava alla Reserva, e vedi da vicino il vero vivaio.",
+vT:"Gli idoli di domani, in un minuto",vL:"Microvideo di un minuto dei giovani giocatori delle divisioni giovanili del club. Esclusivi per i soci internazionali.",vB:"Solo soci",vP:"Giovane giocatore",vW:"Guarda",
 stT:"Iscriviti in tre passaggi",s1t:"Crea il tuo account",s1p:"Apri il portale dei soci e registrati con la tua email.",
 s2t:"Scegli la tessera",s2p:"Seleziona l’opzione internazionale e completa il pagamento.",
 s3t:"Goditi i vantaggi",s3p:"Accedi per guardare le partite e vedere i contenuti esclusivi.",
@@ -250,6 +278,8 @@ benT:"Qué recibes",b1t:"Partidos en vivo",b1p:"Sigue cada partido en tiempo rea
 b2t:"Plataforma oficial",b2p:"Accede a la plataforma de Argentinos Juniors con tu cuenta personal de socio.",
 b3t:"Gestiónalo online",b3p:"Regístrate, renueva y actualiza tus datos desde cualquier país, en cualquier momento.",
 b4t:"Contenido exclusivo",b4p:"Noticias, videos y entre bastidores solo para socios.",
+b5t:"Partidos de inferiores",b5p:"Accede a los partidos de inferiores, de Octava a Reserva, y mira el semillero real de cerca.",
+vT:"Los ídolos de mañana, en un minuto",vL:"Microvideos de un minuto de jóvenes jugadores de las divisiones inferiores del club. Exclusivos para socios internacionales.",vB:"Solo socios",vP:"Joven jugador",vW:"Ver",
 stT:"Únete en tres pasos",s1t:"Crea tu cuenta",s1p:"Abre el portal de socios y regístrate con tu email.",
 s2t:"Elige tu membresía",s2p:"Selecciona la opción internacional y completa el pago.",
 s3t:"Disfruta tus beneficios",s3p:"Inicia sesión para ver partidos y contenido exclusivo.",
@@ -268,6 +298,8 @@ benT:"O que você recebe",b1t:"Jogos ao vivo",b1p:"Acompanhe cada jogo em tempo 
 b2t:"Plataforma oficial",b2p:"Acesse a plataforma do Argentinos Juniors com a sua conta pessoal de sócio.",
 b3t:"Gerencie online",b3p:"Cadastre-se, renove e atualize seus dados de qualquer país, a qualquer momento.",
 b4t:"Conteúdo exclusivo",b4p:"Notícias, vídeos e bastidores exclusivos para sócios.",
+b5t:"Jogos das categorias de base",b5p:"Acesse os jogos das categorias de base, da Octava à Reserva, e veja de perto o verdadeiro celeiro de talentos.",
+vT:"Os ídolos de amanhã, em um minuto",vL:"Microvídeos de um minuto de jovens jogadores das categorias de base do clube. Exclusivos para sócios internacionais.",vB:"Só sócios",vP:"Jovem jogador",vW:"Assistir",
 stT:"Associe-se em três passos",s1t:"Crie sua conta",s1p:"Abra o portal de sócios e cadastre-se com seu e-mail.",
 s2t:"Escolha sua associação",s2p:"Selecione a opção internacional e conclua o pagamento.",
 s3t:"Aproveite os benefícios",s3p:"Entre para assistir aos jogos e ver conteúdo exclusivo.",
